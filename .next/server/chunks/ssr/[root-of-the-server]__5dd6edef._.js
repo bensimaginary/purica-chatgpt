@@ -171,7 +171,7 @@ Always consult a healthcare professional before making changes to your health ro
 `,iW=(0,f.default)(fi.div).withConfig({displayName:"ChatbotModal__ModalContainer",componentId:"sc-8f4271a4-1"})`
   width: 90%;
   max-width: 700px;
-  height: 80vh;
+  height: 86vh;
   max-height: 700px;
   background-color: ${a=>a.theme.colors.background};
   border-radius: 24px;
