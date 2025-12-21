@@ -1,7 +1,7 @@
 // public/embed.js
 
 (function() {
-    const VERCEL_APP_URL = 'https://purica-chatgpt-umber.vercel.app/';
+    const VERCEL_APP_URL = 'https://purica-chatgpt-umber.vercel.app';
     const SCRIPT_ID = 'chatbot-embed-script'; // This can remain constant.
 
     // --- Find the script tag to read its parameters ---
