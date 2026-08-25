@@ -1,0 +1,124 @@
+﻿"ID","Handle","Command","Title","Body HTML","Created At","Updated At","Published","Published At","Template Suffix"
+"124749414699","contact","MERGE","Contact Our Team","","2023-08-02 08:57:01 -0700","2026-07-20 13:51:37 -0700","true","2023-08-02 08:57:01 -0700","contact"
+"129991213355","faq","MERGE","FAQ","","2023-10-11 16:53:15 -0700","2026-07-10 12:36:17 -0700","true","2023-10-11 16:53:15 -0700","faq"
+"131038871851","privacy-policy","MERGE","Privacy Policy","This privacy notice discloses the privacy practices for PURICA. This privacy notice applies solely to information collected by this website. It will notify you of the following:
+<ol type=""1"">
+<li>What personally identifiable information is collected from you through the website, how it is used and with whom it may be shared.</li>
+<li>What choices are available to you regarding the use of your data.</li>
+<li>The security procedures in place to protect the misuse of your information.</li>
+<li>How you can correct any inaccuracies in the information.</li>
+</ol>
+<h3>Information Collection, Use, and Sharing</h3>
+We are the sole owners of the information collected on this site. We only have access to/collect information that you voluntarily give us via email or other direct contact from you. We will not sell or rent this information to anyone. We will use your information to respond to you, regarding the reason you contacted us. We will not share your information with any third party outside of our organization, other than as necessary to fulfill your request, e.g. to ship an order. Unless you ask us not to, we may contact you via email in the future to tell you about specials, new products or services, or changes to this privacy policy.
+<h3>Your Access to and Control Over Information</h3>
+You may opt out of any future contacts from us at any time. You can do the following at any time by contacting us via the email address or phone number given on our website:
+<ul>
+<li>See what data we have about you, if any.</li>
+<li>Change/correct any data we have about you.</li>
+<li>Have us delete any data we have about you.</li>
+<li>Express any concern you have about our use of your data.</li>
+</ul>
+<h3>Security</h3>
+We take precautions to protect your information. When you submit sensitive information via the website, your information is protected both online and offline. Wherever we collect sensitive information (such as credit card data), that information is encrypted and transmitted to us in a secure way. You can verify this by looking for a lock icon in the address bar and looking for “https” at the beginning of the address of the Web page. While we use encryption to protect sensitive information transmitted online, we also protect your information offline. Only employees who need the information to perform a specific job (for example, billing or customer service) are granted access to personally identifiable information. The computers/servers in which we store personally identifiable information are kept in a secure environment.
+<h3>Orders</h3>
+We request information from you on our order form. To buy from us, you must provide contact information (like name and shipping address) and financial information (like credit card number, expiration date). This information is used for billing purposes and to fill your orders. If we have trouble processing an order, we’ll use this information to contact you.
+<h3>Cookies</h3>
+We use “cookies” on this site. A cookie is a piece of data stored on a site visitor’s hard drive to help us improve your access to our site and identify repeat visitors to our site. For instance, when we use a cookie to identify you, you would not have to log in a password more than once, thereby saving time while on our site. Cookies can also enable us to track and target the interests of our users to enhance the experience on our site. Usage of a cookie is in no way linked to any personally identifiable information on our site.
+<h3>Links</h3>
+This website contains links to other sites. Please be aware that we are not responsible for the content or privacy practices of such other sites. We encourage our users to be aware when they leave our site and to read the privacy statements of any other site that collects personally identifiable information.
+<h3>Surveys &amp; Contests</h3>
+From time-to-time our site requests information via surveys or contests. Participation in these surveys or contests is completely voluntary and you may choose whether or not to participate and therefore disclose this information. Information requested may include contact information (such as name and shipping address), and demographic information (such as zip code, age level). Contact information will be used to notify the winners and award prizes. Survey information will be used for purposes of monitoring or improving the use and satisfaction of this site <strong>If you feel that we are not abiding by this privacy policy, you should contact us immediately via telephone at +1 250-746-9397 or via <a href=""mailto:service@purica.com"">email</a>.</strong>","2023-11-16 17:27:15 -0800","2026-07-10 12:36:17 -0700","true","2023-11-16 17:27:15 -0800","utility"
+"131039199531","disclaimer","MERGE","Disclaimer","<meta charset=""utf-8"">
+<p>Inspired by nature and backed by science, PURICA is committed to creating new horizons in health and wellness by empowering you with the finest whole foods, supplements and lifestyle solutions. That is our mission and we take it to heart in everything we produce and put our name on.</p>
+<p>We work hard to ensure that all of our products can be easily found and cross-checked for the ingredients they contain. It is a priority for our production team to consistently achieve 100% compliance with Health Canada guidelines and protocols, meeting and exceeding your expectations.</p>
+<p>We encourage you to check out our blogs, wellness tips and other product information for tips on how to improve your health through positive lifestyle choices.</p>
+<p>It is also important for us to note that the information provided by PURICA on PURICA.com and on our social broadcast channels is for informational purposes only. It is not intended as a substitute for advice from a physician or other health care professional, and should not be used for diagnosis or treatment of any health problem or for prescription of any medication or other treatment.</p>
+<p>A health care professional should be consulted before starting any diet, exercise or supplementation program, before taking any medication, or if you have or suspect you might have a health problem. Do not discontinue any other medical treatments without first consulting your doctor.</p>
+<p>A life fueled by whole foods, natural supplements and positive lifestyle solutions is what inspires us to make PURICA synonymous with <em>Nature. Science. You.</em> Together, we can achieve our vision: A world where you can achieve your fullest potential in every aspect of life, work and play.</p>
+<p>Thank you for your confidence in the PURICA family.</p>","2023-11-16 17:41:53 -0800","2026-07-10 12:36:17 -0700","true","2023-11-16 17:41:53 -0800","utility"
+"131039625515","shipping-returns","MERGE","Shipping & Returns","<h3>Regular mail within Canada</h3>
+<p>The delivery standard for regular mail sent inside Canada is:</p>
+<ul>
+<li>Two business days for local mail</li>
+<li>Three business days within the province</li>
+<li>Four days for national mail</li>
+</ul>
+<p>These time frames are not guaranteed, as weather and mail volume can affect delivery.</p>
+<h3>Returns</h3>
+<p>If you aren’t happy, we aren’t happy, so let us make this right for you. Simply email: <a href=""mailto:shop@purica.com"">shop@purica.com</a> within 30 days of purchase. Please note that we don’t offer refunds or exchanges on expired product. If you have questions give us a call at 1.877.746.9397 and ask someone from our Customer Experience Team can help you out.</p>","2023-11-16 17:47:03 -0800","2026-07-10 12:36:17 -0700","true","2023-11-16 17:47:03 -0800","utility"
+"131039723819","payment-taxes","MERGE","Payment & Taxes","<h2>Payment</h2>
+<h3>What type of payment do you accept?</h3>
+<p>We accept the following methods of payment, Visa, Mastercard, Discovery &amp; American Express and Paypal. We do not accept Visa Debit Cards at this time and orders are subject to review. Your purchase from PURICA will show on your Credit Card statement as PURICA - THE NUTRACEUTICAL</p>
+<h3>What currency is PURICA sold in?</h3>
+<p>All products are in Canadian dollars.</p>
+<h3>Tax Guidelines</h3>
+<p>Outside of Canada:  There will be no taxes charged to orders shipped outside of Canada.   In Canada: GST, PST and HST will be charged where applicable to orders shipped within Canada.</p>
+<h2>Ordering</h2>
+<h3>Am I charged immediately when I place my order?</h3>
+<p>At the time of placing your order, goes through a quick pre-authorization then your credit card is charged after that before it ships</p>
+<h3>Can my mailing and billing address be different?</h3>
+<p>Yes, taxes are billed according to the Country and Province being mailed to.</p>
+<h3>Do you ship backorders?</h3>
+<p>If you placed an order on an item and didn’t receive it and there is a zero amount on your invoice next to that item, you weren’t charged for it. At this time we don’t send out backorders and you will need to reorder once the item becomes available again on our eStore (It will show as available on the product page).</p>
+<h3>I’ve changed my mind; can I change or cancel my order?</h3>
+<p>Orders are processed and shipped as soon as possible so please contact us immediately after placing your order if you have changed your mind. If we can catch your order before it goes to our warehouse, we may be able to modify or cancel it. We also don’t keep a record of your credit card details so we will require these details if we’re able to modify or cancel your order.</p>
+<h3>I have a promo code, how do I use it?</h3>
+<p>You can apply your promo code in your shopping cart where the box asks for your ‘Coupon Code’. Enter it in the box and click apply.</p>
+<h3>Can I use more than one promo code?</h3>
+<p>No. The code you were provided is not able to be used in conjunction with any other offers.</p>
+<h3>I missed the latest PURICA eStore promotion by one day, is it still possible to use the Promo Code for a discount on my order?</h3>
+<p>PURICA online promotions are made available during specific dates communicated through our email newsletter – PURICA News and through notifications on our websites. After the promotion end date the Promo code expires and cannot be used. Get notifications on specials available through the PURICA eStore – subscribe to – PURICA News</p>","2023-11-16 17:48:01 -0800","2026-07-10 12:36:17 -0700","true","2023-11-16 17:48:01 -0800","utility"
+"131039756587","mushroom-info","MERGE","Mushroom Info","","2023-11-16 17:51:34 -0800","2026-07-10 12:36:17 -0700","true","2023-11-16 17:51:34 -0800","mushroom-info"
+"131080880427","store-locator","MERGE","Store Locator","<!-- Start Stockist.co widget -->
+<div data-stockist-widget-tag=""u20060"">Loading store locator
+from <a href=""https://stockist.co"">Stockist store locator</a>...</div>
+<script>
+  (function(s,t,o,c,k){c=s.createElement(t);c.src=o;c.async=1;
+  k=s.getElementsByTagName(t)[0];k.parentNode.insertBefore(c,k);
+  })(document,'script','//stockist.co/embed/v1/widget.min.js');
+</script>
+<!-- End Stockist.co widget -->","2023-11-18 10:32:17 -0800","2026-07-10 12:36:17 -0700","true","2023-11-18 10:32:17 -0800","store-locator"
+"131277127979","learn","MERGE","FYI","","2023-11-25 14:10:30 -0800","2026-07-10 12:36:17 -0700","true","2023-11-25 14:10:30 -0800","learn"
+"131567616299","redirect","MERGE","Redirect","","2023-12-06 20:05:02 -0800","2026-07-17 13:24:35 -0700","false","","redirect"
+"133579309355","giveaway-entered","MERGE","Thanks for entering the giveaway!","","2024-02-15 11:36:08 -0800","2026-07-10 12:36:17 -0700","true","2024-02-15 11:36:08 -0800",""
+"135486701867","thank-you","MERGE","Thank You","<h2 style=""height: 300px; text-align: center;"">You have subscribed to the Purica newsletter!</h2>","2024-04-19 14:28:57 -0700","2026-07-10 12:36:17 -0700","true","2024-04-19 14:28:57 -0700","thank-you"
+"136395817259","mushrooms","MERGE","Mushrooms","","2024-05-22 17:07:41 -0700","2026-07-10 12:36:17 -0700","true","2024-05-26 12:03:55 -0700","mushroom-landing"
+"150582591787","starter-collections","MERGE","Starter Collections","","2025-05-08 16:07:48 -0700","2026-07-10 12:36:17 -0700","true","2025-05-08 16:08:06 -0700","starter-packs"
+"154772111659","home-2026","MERGE","Home 2026","","2025-09-01 13:30:22 -0700","2026-07-21 12:53:28 -0700","true","2025-09-01 13:30:16 -0700","home-2026"
+"167077609771","terms-of-service","MERGE","Terms of Service","<div>The Purica mobile message service (the ""Service"") is operated by Purica (“Purica”, “we”, or “us”). Your use of the Service constitutes your agreement to these terms and conditions (“Mobile Terms”). We may modify or cancel the Service or any of its features without notice. To the extent permitted by applicable law, we may also modify these Mobile Terms at any time and your continued use of the Service following the effective date of any such changes shall constitute your acceptance of such changes.<br>
+</div>
+<div>
+<br>By consenting to Purica’s SMS/text messaging service, you agree to receive recurring SMS/text messages from and on behalf of Purica through your wireless provider to the mobile number you provided, even if your mobile number is registered on any state or federal Do Not Call list. Text messages may be sent using an automatic telephone dialing system or other technology. Promotional messages may include promotions, specials, and other marketing offers (e.g., cart reminders).<br>
+</div>
+<div>
+<br>You understand that you do not have to sign up for this program in order to make any purchases, and your consent is not a condition of any purchase with Purica. Your participation in this program is completely voluntary.<br>
+</div>
+<div>
+<br>We do not charge for the Service, but you are responsible for all charges and fees associated with text messaging imposed by your wireless provider. Message frequency varies. Message and data rates may apply. Check your mobile plan and contact your wireless provider for details. You are solely responsible for all charges related to SMS/text messages, including charges from your wireless provider.<br>
+</div>
+<div>
+<br>You may opt-out of the Service at any time. Text the single keyword command STOP to +18445261890 or click the unsubscribe link (where available) in any text message to cancel. You'll receive a one-time opt-out confirmation text message. No further messages will be sent to your mobile device, unless initiated by you. If you have subscribed to other Purica mobile message programs and wish to cancel, except where applicable law requires otherwise, you will need to opt out separately from those programs by following the instructions provided in their respective mobile terms.<br>
+</div>
+<div>
+<br>For Service support or assistance, text HELP to +18445261890 or email<span> </span><a href=""mailto:kate@purica.com"" rel=""noreferrer"" target=""_blank"">shop@purica.com</a>.<br>
+</div>
+<div>
+<br>We may change any short code or telephone number we use to operate the Service at any time and will notify you of these changes. You acknowledge that any messages, including any STOP or HELP requests, you send to a short code or telephone number we have changed may not be received and we will not be responsible for honoring requests made in such messages.<br>
+</div>
+<div>
+<br>The wireless carriers supported by the Service are not liable for delayed or undelivered messages. You agree to provide us with a valid mobile number. If you get a new mobile number, you will need to sign up for the program with your new number.<br>
+</div>
+<div>
+<br>To the extent permitted by applicable law, you agree that we will not be liable for failed, delayed, or misdirected delivery of any information sent through the Service, any errors in such information, and/or any action you may or may not take in reliance on the information or Service.<br>
+</div>
+<div>
+<br>We respect your right to privacy. To see how we collect and use your personal information, please see our<span> </span><a href=""https://purica.com/pages/privacy-policy"" rel=""noreferrer"" target=""_blank"">Privacy Notice</a>.</div>","2025-11-30 21:02:52 -0800","2026-07-10 12:36:17 -0700","true","2025-11-30 21:02:51 -0800","page"
+"171463082283","zensations","MERGE","Zensations","","2026-04-13 14:02:15 -0700","2026-07-10 12:36:17 -0700","true","2026-04-17 16:06:04 -0700","zensations-landing"
+"172259410219","great-gear-giveaway","MERGE","Great Gear Giveaway","","2026-05-07 11:00:16 -0700","2026-07-13 12:15:52 -0700","false","","summer-giveaway"
+"174258979115","our-story","MERGE","Our Story","","2026-06-09 11:02:32 -0700","2026-07-10 12:36:17 -0700","true","2026-06-09 11:02:29 -0700","about"
+"174683521323","weekly-digest","MERGE","Weekly Digest","","2026-06-22 15:22:49 -0700","2026-07-10 12:36:17 -0700","true","2026-06-22 15:21:18 -0700","weekly-digest"
+"174683586859","unbound-podcast","MERGE","Unbound Podcast","","2026-06-22 15:23:32 -0700","2026-07-10 12:36:17 -0700","true","2026-06-22 15:23:30 -0700","unbound-podcast"
+"174683619627","meditation-portal","MERGE","Meditation Portal","","2026-06-22 15:23:50 -0700","2026-07-10 12:36:17 -0700","true","2026-06-22 15:23:48 -0700","meditation-portal"
+"174683652395","sights-and-sounds","MERGE","Sights & Sounds","","2026-06-22 15:24:07 -0700","2026-07-10 12:36:17 -0700","true","2026-06-22 15:24:05 -0700","sights-and-sounds"
+"175763882283","test","MERGE","Test","","2026-07-21 10:16:03 -0700","2026-07-21 10:16:13 -0700","false","","test-page"
+"175991456043","affiliate-program","MERGE","Affiliate program","","2026-07-28 13:34:15 -0700","2026-07-28 14:43:36 -0700","true","2026-07-28 14:14:10 -0700","affiliate-program"
