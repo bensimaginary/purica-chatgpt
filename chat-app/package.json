@@ -1,0 +1,23 @@
+{
+  "name": "purica-chat",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "setup:vector-store": "node --env-file-if-exists=.env.local scripts/setup-vector-store.mjs"
+  },
+  "dependencies": {
+    "next": "^15.4.0",
+    "openai": "^5.12.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-markdown": "^10.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.1.0",
+    "typescript": "^5.8.0"
+  }
+}

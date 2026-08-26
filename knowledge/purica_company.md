@@ -2,20 +2,21 @@
 
 ## Company story
 
-Purica is a Canadian nutraceutical (natural health products) company founded in 1999 by the
-Watkin brothers — co-founders Jason Watkin and Trevor Watkin. The company is 100% Canadian,
-family-owned and operated, and manufactures and ships its products from its headquarters and
-production facility in Cowichan, British Columbia, Canada (Vancouver Island).
+Purica is a Canadian nutraceutical (natural health products) company founded in 1999 by
+Jason Watkin, who remains its owner and chief formulator. The company is 100% Canadian,
+family-owned and operated — the Watkin family (Jason, Anna, Sarah, Olivia and Lucas) all
+work at Purica — and manufactures and ships its products from its headquarters and
+production facility in Duncan, British Columbia, Canada (in the Cowichan Valley on Vancouver Island).
 
-Purica's first product, Recovery, launched from a proprietary formula the founders had been
+Purica's first product, Recovery, launched from a proprietary formula the founder had been
 giving away to help people, and it remains the flagship formula today. Over 25+ years Purica
 has grown into a full line of mushroom and adaptogen supplements, multi-ingredient formulas,
 Zensations functional beverages, and animal health products for pets and horses, while
 contributing to Health Canada's nutraceutical standards.
 
 Company milestones:
-- 1999 — Purica founded in Canada by the Watkin brothers as a pioneering nutraceutical company.
-- First product Recovery launches, based on the proprietary formula they had been giving away to help people.
+- 1999 — Purica founded in Canada by Jason Watkin as a pioneering nutraceutical company.
+- First product Recovery launches, based on the proprietary formula he had been giving away to help people.
 - Advanced product innovation and regulatory standards work, contributing to Health Canada's nutraceutical benchmarks.
 - New production facility opens; continued expansion into consumer wellness products.
 - 2024 — Purica celebrates 25 years of helping people with their wellness.
@@ -30,7 +31,7 @@ lab-cultivated mushrooms and clinically studied ingredients.
 - Phone (Canada & USA, toll free): 1-877-746-9397
 - Phone (other countries): (011) 250-746-9397
 - Contact page: https://purica.com/pages/contact
-- Location: Cowichan, British Columbia, Canada
+- Location: Duncan, British Columbia, Canada
 - To find a physical store that carries Purica products, use the store locator: https://purica.com/pages/store-locator
 
 ## Shipping & delivery
