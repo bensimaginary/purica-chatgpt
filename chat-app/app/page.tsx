@@ -246,7 +246,6 @@ export default function Chat() {
             ↑
           </button>
         </form>
-        {resting && <span className="disclaimer">Wellness guidance, not medical advice.</span>}
       </footer>
     </main>
   );

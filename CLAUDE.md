@@ -18,7 +18,22 @@ knowledge files for the AI's vector store (OpenAI Assistants file_search).
   total 5-6s (vs 5-10s/8-11s default tier; priority ~2x token cost, Ben OK with cost).
   Per-request latency now logged: console JSON line tag "chat-latency" (model, effort, ttft,
   total, token counts) — visible in Vercel function logs / dev terminal.
-  Remaining: Ben deploys to Vercel (set 5 env vars from `.env.local`); website embed later.
+  DEPLOYED 2026-08-28: Vercel project purica-chatgpt (team_UBuke5CQViY7AZdRQU6thvR6),
+  git integration via github.com/bensimaginary/purica-chatgpt (THIS repo, root dir chat-app/),
+  live at https://purica-chatgpt-umber.vercel.app. VERCEL_TOKEN in chat-app/.env.local is
+  project-scoped (CLI won't accept it; use REST API). Env vars set on project; push to main = deploy.
+- **Phase 3 (built 2026-08-28, uncommitted):** theme integration in
+  /Volumes/Data/Clients/purica/purica_newsite/purica_theme (the ACTIVE theme — the one
+  `shopify theme dev` serves on 9292; staging_purica_theme was wrong guess, reverted).
+  NEVER COMMIT/PUSH purica_theme — main auto-deploys to live via Shopify GitHub integration;
+  Ben reviews and commits himself. Files: snippets/pg__chat-drawer.liquid (drawer-content
+  + lazy iframe + postMessage close + closes mobile menu first), sections/announcement-bar.liquid
+  (desktop chip, design variant 5c), snippets/mobile-menu.liquid (footer 3-col, variant 5d),
+  src/scss/_chat-drawer.scss (+import, compiled), layout/theme.liquid (render),
+  config/settings_schema.json (pg_chat_app_url text setting, empty = default Vercel URL).
+  All verified in browser: desktop chip->drawer, iframe ✕ closes drawer, mobile menu->chat.
+  Design source: "Purica chatbot assistant design.zip" on Desktop (Entry.dc.html = 3 desktop
+  variants + mobile; Ben chose 5c cream outline chip).
   Old setup used GPT-4.1 (screenshot showed gpt-4.1-nano) with a vector store; `reference/old_prompt.md`
   is the previous system prompt — good spirit, but references dead products and an old vector
   store ID (`vs_69476c23c9c48191b760430054e0cc4c`). Do not reuse verbatim.
