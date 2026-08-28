@@ -40,6 +40,9 @@ export async function POST(req: Request) {
     store: true,
   });
 
+  const t0 = Date.now();
+  let ttft: number | null = null;
+
   const encoder = new TextEncoder();
   const body = new ReadableStream({
     async start(controller) {
@@ -48,9 +51,25 @@ export async function POST(req: Request) {
       try {
         for await (const event of stream) {
           if (event.type === "response.output_text.delta") {
+            ttft ??= Date.now() - t0;
             send("delta", { text: event.delta });
           } else if (event.type === "response.completed") {
             send("done", { responseId: event.response.id });
+            // Latency log — visible in Vercel function logs (and terminal in dev).
+            const u = event.response.usage;
+            console.log(
+              JSON.stringify({
+                tag: "chat-latency",
+                model: event.response.model,
+                effort: event.response.reasoning?.effort ?? null,
+                ttftMs: ttft,
+                totalMs: Date.now() - t0,
+                inputTokens: u?.input_tokens,
+                outputTokens: u?.output_tokens,
+                reasoningTokens: u?.output_tokens_details?.reasoning_tokens,
+                multiTurn: Boolean(previousResponseId),
+              })
+            );
           }
         }
       } catch (err) {

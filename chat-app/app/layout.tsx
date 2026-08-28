@@ -1,13 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Fraunces, Karla } from "next/font/google";
 import "./globals.css";
-
-const fraunces = Fraunces({
-  subsets: ["latin"],
-  variable: "--font-display",
-  axes: ["SOFT", "opsz"],
-});
-const karla = Karla({ subsets: ["latin"], variable: "--font-body" });
 
 export const metadata: Metadata = {
   title: "Purica Assistant",
@@ -18,12 +10,15 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#20372b",
+  themeColor: "#0e3742",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${fraunces.variable} ${karla.variable}`}>
+    <html lang="en">
+      <head>
+        <link rel="stylesheet" href="https://use.typekit.net/ljx6dad.css" />
+      </head>
       <body>{children}</body>
     </html>
   );

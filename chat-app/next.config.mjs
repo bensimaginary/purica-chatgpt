@@ -8,7 +8,8 @@ const nextConfig = {
         headers: [
           {
             key: "Content-Security-Policy",
-            value: "frame-ancestors 'self' https://purica.com https://*.purica.com https://*.myshopify.com",
+            value:
+              "frame-ancestors 'self' https://purica.com https://*.purica.com https://*.myshopify.com http://127.0.0.1:9292 http://localhost:9292",
           },
         ],
       },

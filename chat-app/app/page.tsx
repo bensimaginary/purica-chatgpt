@@ -2,8 +2,34 @@
 
 import { useEffect, useRef, useState } from "react";
 import ReactMarkdown from "react-markdown";
+import products from "@/lib/products.json";
 
 type Msg = { role: "user" | "assistant"; text: string; error?: boolean };
+type ProductInfo = { title: string; image: string | null; sizes: string | null; fromPrice: string };
+
+const PRODUCTS = products as Record<string, ProductInfo>;
+
+function productHandles(markdown: string): string[] {
+  const seen = new Set<string>();
+  for (const m of markdown.matchAll(/https:\/\/purica\.com\/products\/([a-z0-9-]+)/g)) {
+    if (PRODUCTS[m[1]]) seen.add(m[1]);
+  }
+  return [...seen].slice(0, 3);
+}
+
+function ProductCard({ handle }: { handle: string }) {
+  const p = PRODUCTS[handle];
+  return (
+    <a className="product-card" href={`https://purica.com/products/${handle}`} target="_blank" rel="noopener">
+      <span className="thumb">{p.image && <img src={p.image} alt="" loading="lazy" />}</span>
+      <span className="card-info">
+        <span className="card-title">{p.title}</span>
+        {p.sizes && <span className="card-meta">{p.sizes}</span>}
+        <span className="card-cta">View product →</span>
+      </span>
+    </a>
+  );
+}
 
 const SUGGESTIONS = [
   "What can help me sleep better?",
@@ -11,6 +37,17 @@ const SUGGESTIONS = [
   "Something for my dog's joint health",
   "What's in Recovery, exactly?",
 ];
+
+function Spark({ size }: { size: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" aria-hidden>
+      <path
+        d="M12 1.8 C12 6.8 17.2 12 22.2 12 C17.2 12 12 17.2 12 22.2 C12 17.2 6.8 12 1.8 12 C6.8 12 12 6.8 12 1.8 Z"
+        fill="#fbdcb5"
+      />
+    </svg>
+  );
+}
 
 export default function Chat() {
   const [messages, setMessages] = useState<Msg[]>([]);
@@ -23,6 +60,20 @@ export default function Chat() {
   useEffect(() => {
     scrollRef.current?.scrollTo({ top: scrollRef.current.scrollHeight });
   }, [messages]);
+
+  const resting = messages.length === 0;
+
+  function newChat() {
+    setMessages([]);
+    prevResponseId.current = undefined;
+    setInput("");
+    textareaRef.current?.focus();
+  }
+
+  function closePanel() {
+    // The host page owns the iframe/modal; it listens for this and hides the panel.
+    window.parent?.postMessage({ type: "purica-assistant:close" }, "*");
+  }
 
   async function send(text: string) {
     const message = text.trim();
@@ -78,50 +129,93 @@ export default function Chat() {
 
   return (
     <main className="panel">
-      <header className="header">
-        <h1>
-          Purica<span className="spark"> ✳</span> Assistant
-        </h1>
-        <p>Nature · Science · You</p>
-      </header>
-
-      <div className="messages" ref={scrollRef}>
-        {messages.length === 0 && (
-          <div className="empty">
-            <div className="mark">✳</div>
-            <h2>How can we help you feel your best?</h2>
-            <p>Ask about products, ingredients, or a wellness goal.</p>
-            <div className="chips">
-              {SUGGESTIONS.map((s) => (
-                <button key={s} onClick={() => send(s)}>
-                  {s}
-                </button>
-              ))}
+      <header className={`hero ${resting ? "tall" : "compact"}`}>
+        <div className="art" />
+        <div className="scrim" />
+        <div className="inner">
+          <div className="brandrow">
+            <div className="brand">
+              <Spark size={resting ? 22 : 20} />
+              <span className="wordmark">PURICA ASSISTANT</span>
             </div>
-          </div>
-        )}
-        {messages.map((m, i) => (
-          <div key={i} className={`msg ${m.role}${m.error ? " error" : ""}`}>
-            {m.role === "assistant" && m.text === "" ? (
-              <span className="spores">
-                <i />
-                <i />
-                <i />
-              </span>
-            ) : m.role === "assistant" ? (
-              <ReactMarkdown
-                components={{
-                  a: (props) => <a {...props} target="_blank" rel="noopener" />,
-                }}
-              >
-                {m.text}
-              </ReactMarkdown>
-            ) : (
-              m.text
+            {resting && (
+              <button className="close" onClick={closePanel} aria-label="Close">
+                ✕
+              </button>
             )}
           </div>
-        ))}
-      </div>
+          {resting ? (
+            <h1>How can we help you feel your best?</h1>
+          ) : (
+            <div className="headerbtns">
+              <button className="newchat" onClick={newChat}>
+                NEW CHAT
+              </button>
+              <button className="close" onClick={closePanel} aria-label="Close">
+                ✕
+              </button>
+            </div>
+          )}
+        </div>
+      </header>
+
+      {resting ? (
+        <div className="resting">
+          <p className="intro">Ask about a product, an ingredient, or a wellness goal — for you or your animals.</p>
+          <span className="tryasking">TRY ASKING</span>
+          <div className="suggestions">
+            {SUGGESTIONS.map((s) => (
+              <button key={s} onClick={() => send(s)}>
+                {s}
+                <span className="arrow">→</span>
+              </button>
+            ))}
+          </div>
+        </div>
+      ) : (
+        <div className="messages" ref={scrollRef}>
+          {messages.map((m, i) =>
+            m.role === "user" ? (
+              <div key={i} className="msg user">
+                {m.text}
+              </div>
+            ) : (
+              <div key={i} className={`msg assistant${m.error ? " error" : ""}`}>
+                <div className="assistant-label">
+                  <Spark size={13} />
+                  <span>PURICA ASSISTANT</span>
+                </div>
+                {m.text === "" ? (
+                  <span className="spores">
+                    <i />
+                    <i />
+                    <i />
+                  </span>
+                ) : (
+                  <>
+                    <div className="assistant-body">
+                      <ReactMarkdown
+                        components={{
+                          a: (props) => <a {...props} target="_blank" rel="noopener" />,
+                        }}
+                      >
+                        {m.text}
+                      </ReactMarkdown>
+                    </div>
+                    {!busy || i < messages.length - 1 ? (
+                      <div className="product-cards">
+                        {productHandles(m.text).map((h) => (
+                          <ProductCard key={h} handle={h} />
+                        ))}
+                      </div>
+                    ) : null}
+                  </>
+                )}
+              </div>
+            )
+          )}
+        </div>
+      )}
 
       <footer className="composer">
         <form
@@ -148,12 +242,11 @@ export default function Chat() {
               }
             }}
           />
-          <button type="submit" disabled={busy || !input.trim()} aria-label="Send">
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden>
-              <path d="M8 13V3M8 3L3.5 7.5M8 3l4.5 4.5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
-            </svg>
+          <button type="submit" className="send" disabled={busy || !input.trim()} aria-label="Send">
+            ↑
           </button>
         </form>
+        {resting && <span className="disclaimer">Wellness guidance, not medical advice.</span>}
       </footer>
     </main>
   );
