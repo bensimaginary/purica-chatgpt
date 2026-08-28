@@ -1,0 +1,302 @@
+{
+ "adrenal-support": {
+  "title": "Adrenal Support",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Adrenal-Support-60-caps_dedf2c3f-7bdf-4059-99b3-85a6847d98a9.png?v=1750216795",
+  "sizes": "60 caps · 120 caps",
+  "fromPrice": "35.95"
+ },
+ "ashwagandha": {
+  "title": "Ashwagandha",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Ashwagandha-120-caps.png?v=1748968100",
+  "sizes": "120 caps",
+  "fromPrice": "38.95"
+ },
+ "awakening-essentials": {
+  "title": "Awakening Essentials",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/AwakeningEssentialsProdImg.jpg?v=1747082775",
+  "sizes": null,
+  "fromPrice": "102.90"
+ },
+ "betaine": {
+  "title": "Betaine",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Betaine-180-caps_385ab17f-bf9a-4649-b516-585db4b3a827.png?v=1748968793",
+  "sizes": "180 caps",
+  "fromPrice": "22.95"
+ },
+ "chaga": {
+  "title": "Chaga",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Chaga-60-caps.png?v=1750217031",
+  "sizes": "60 caps · 120 caps · 30 caps",
+  "fromPrice": "19.95"
+ },
+ "clarified-harmony-trio": {
+  "title": "Clarified Harmony Trio",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/ClarifiedHarmonyTrioProdImg.jpg?v=1747105139",
+  "sizes": null,
+  "fromPrice": "137.85"
+ },
+ "complete-360": {
+  "title": "Complete 360",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Complete-360-120-caps.png?v=1748916423",
+  "sizes": "120 caps · 30 caps · 360 caps",
+  "fromPrice": "17.95"
+ },
+ "cordyceps": {
+  "title": "Cordyceps",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Cordyceps-60-caps_bf0d1df2-381a-4c97-865d-a47fed389bfc.png?v=1750217124",
+  "sizes": "60 caps · 120 caps · 30 caps",
+  "fromPrice": "19.95"
+ },
+ "curcumin": {
+  "title": "Curcumin",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Curcumin-60-caps_40f3b4c2-e821-4928-b844-e2c2a91b1fe5.png?v=1748914473",
+  "sizes": "60 caps · 120 caps · 15 caps",
+  "fromPrice": "19.95"
+ },
+ "curcumin-bdm50": {
+  "title": "Curcumin BDM50",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Curcumin-BDM50-60-caps.png?v=1750202126",
+  "sizes": "60 caps · 30 caps · 15 caps",
+  "fromPrice": "23.95"
+ },
+ "purica-gift-card": {
+  "title": "Digital Gift Card",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Purica_Gift_Card_30.jpg?v=1761762921",
+  "sizes": "$30.00 · $50.00 · $100.00",
+  "fromPrice": "30.00"
+ },
+ "equine-ha-300": {
+  "title": "Equine HA 300",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/EquineHA300990g.png?v=1749844804",
+  "sizes": "990g · 330g",
+  "fromPrice": "45.95"
+ },
+ "equine-l-lysine": {
+  "title": "Equine L-Lysine",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Equine_L-Lysine_800g.png?v=1752792857",
+  "sizes": "800g",
+  "fromPrice": "23.95"
+ },
+ "equine-vegan-msm": {
+  "title": "Equine MSM",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Equine_MSM_1kg.png?v=1752792778",
+  "sizes": "1kg · 5kg",
+  "fromPrice": "26.95"
+ },
+ "equine-recovery": {
+  "title": "Equine Recovery",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Equine_Recovery_Extra_1kg.png?v=1743614725",
+  "sizes": "1kg · 3kg · 5kg",
+  "fromPrice": "102.95"
+ },
+ "equine-renewal": {
+  "title": "Equine Renewal",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Equine_Renewal_1kg.png?v=1757012180",
+  "sizes": "1kg · 3kg · 5kg",
+  "fromPrice": "69.95"
+ },
+ "equine-vitamin-e": {
+  "title": "Equine Vitamin E",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Equine_Vitamin_E_900g.png?v=1752793055",
+  "sizes": "900g",
+  "fromPrice": "89.95"
+ },
+ "fiberlicious": {
+  "title": "Fiberlicious",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Fiberlicious-250g_9eda6782-e04c-4943-9967-451fabb14097.png?v=1748913470",
+  "sizes": "250g · 800g",
+  "fromPrice": "18.95"
+ },
+ "full-potential-collection": {
+  "title": "Full Potential Collection",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/FullPotentialCollectionProdImg.jpg?v=1747125700",
+  "sizes": null,
+  "fromPrice": "237.75"
+ },
+ "glucosamine-hcl": {
+  "title": "Glucosamine",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Glucosamine-180-caps_2b0e2ea5-401b-46db-96fc-79472ef50568.png?v=1783094697",
+  "sizes": "180 caps · 300g",
+  "fromPrice": "28.95"
+ },
+ "grape-seed-extract": {
+  "title": "Grape Seed Extract",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Grape-Seed-120-caps.png?v=1752793535",
+  "sizes": "120 caps",
+  "fromPrice": "31.95"
+ },
+ "hyaluronic-acid": {
+  "title": "Hyaluronic Acid+",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Hyaluronic-Acid-60-caps.png?v=1773166998",
+  "sizes": "60 caps",
+  "fromPrice": "40.00"
+ },
+ "immune-7": {
+  "title": "Immune 7",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Immune-7-60-caps.png?v=1750217320",
+  "sizes": "60 caps · 120 caps · 30 caps",
+  "fromPrice": "17.95"
+ },
+ "immune-pet": {
+  "title": "Immune Pet",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Immune_Pet_100g.png?v=1750202716",
+  "sizes": "100g",
+  "fromPrice": "60.95"
+ },
+ "l-lysine": {
+  "title": "L-Lysine",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/L-Lysine-180-caps_19c16124-23b2-4366-83f0-965c707ec4c2.png?v=1748913185",
+  "sizes": "180 caps · 300g",
+  "fromPrice": "22.95"
+ },
+ "lions-mane": {
+  "title": "Lion's Mane",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Lion_s-Mane-60-caps_42fe5d09-ffbe-4548-81b9-d961b54ffa2a.png?v=1749440394",
+  "sizes": "60 caps · 120 caps · 30 caps",
+  "fromPrice": "19.95"
+ },
+ "magnesium": {
+  "title": "Magnesium Effervescent",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Magnesium-Raspberry-150g_c55fd5b3-f2c8-456e-a7c5-91a11a496f64.png?v=1748914269",
+  "sizes": "150g / Raspberry · 150g / Lemon-Lime · 300g / Raspberry",
+  "fromPrice": "28.95"
+ },
+ "menopause-relief": {
+  "title": "Menopause Relief",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Menopause-Relief-60-caps_0f001d0b-bef3-4144-b2de-fa8d7249eb54.png?v=1774543112",
+  "sizes": "60 caps · 120 caps · 3x 120 caps",
+  "fromPrice": "33.95"
+ },
+ "pet-curcumin": {
+  "title": "Pet Curcumin +",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Pet-Curcumin-60-Chews.png?v=1748919482",
+  "sizes": "60 chews · 30 chews",
+  "fromPrice": "28.95"
+ },
+ "pet-recovery": {
+  "title": "Pet Recovery",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Pet_Recovery_Extra_60_chews.png?v=1750212725",
+  "sizes": "60 chews · 120 chews · 30 chews",
+  "fromPrice": "19.95"
+ },
+ "power-cordyceps": {
+  "title": "Power Cordyceps",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Cordyceps-Militaris-120-caps.png?v=1778018361",
+  "sizes": "60 caps · 120 caps",
+  "fromPrice": "42.00"
+ },
+ "power-protein": {
+  "title": "Power Protein",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Power-Protein-Vanilla-630g.png?v=1778258128",
+  "sizes": "Vanilla · Chocolate · Natural",
+  "fromPrice": "59.00"
+ },
+ "shilajit": {
+  "title": "PrimaVie Shilajit",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Shilajit-60-caps.png?v=1753493405",
+  "sizes": "60 caps",
+  "fromPrice": "44.95"
+ },
+ "probiotic-cardio": {
+  "title": "Probiotic Cardio",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Probiotic-Cardio-60-caps.png?v=1773700587",
+  "sizes": "30 caps · 60 caps",
+  "fromPrice": "28.95"
+ },
+ "probiotic-intensive-g-i": {
+  "title": "Probiotic Intensive G.I.",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/INtensive-GI-60-caps.png?v=1773700240",
+  "sizes": "30 caps · 60 caps",
+  "fromPrice": "34.95"
+ },
+ "purica-triskele-felt-tote-bag": {
+  "title": "Purica Triskele Felt Tote Bag",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Puricafeltbaggrey2.jpg?v=1780525110",
+  "sizes": "White · Dark Heather Grey",
+  "fromPrice": "20.00"
+ },
+ "purica-triskele-sherpa-cozy-blanket": {
+  "title": "Purica Triskele Sherpa Cozy Blanket",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/PuricaBlanket2.jpg?v=1780528272",
+  "sizes": null,
+  "fromPrice": "78.00"
+ },
+ "purica-triskele-vegan-leather-notebook": {
+  "title": "Purica Triskele Vegan Leather Notebook",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/PuricaNotebook.jpg?v=1780529195",
+  "sizes": null,
+  "fromPrice": "18.00"
+ },
+ "purica-triskele-water-bottle": {
+  "title": "Purica Triskele Water Bottle",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/PuricaWaterbottlewhite.jpg?v=1780524396",
+  "sizes": "Warm White · Natural Green",
+  "fromPrice": "35.00"
+ },
+ "recovery": {
+  "title": "Recovery",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Recovery-180-caps.png?v=1748917022",
+  "sizes": "180 caps · 360 caps · 150g",
+  "fromPrice": "32.95"
+ },
+ "recovery-3-0": {
+  "title": "Recovery 3.0",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Recovery-3.0-120-caps_f85b4e9f-ffb2-46ab-958b-16f7a93a22e4.png?v=1748917160",
+  "sizes": "120 caps · 240 caps · 3x120 caps",
+  "fromPrice": "17.95"
+ },
+ "reishi": {
+  "title": "Red Reishi",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Red-Reishi-60-caps.png?v=1750217082",
+  "sizes": "60 caps · 120 caps · 30 caps",
+  "fromPrice": "19.95"
+ },
+ "sleep-support": {
+  "title": "Sleep Support",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Sleep-Support-60-caps_70b35c23-4d66-49e9-8e4e-fdfb55eb8f4f.png?v=1748917810",
+  "sizes": "60 caps · 3x60 caps · 14 caps",
+  "fromPrice": "16.95"
+ },
+ "turkey-tail": {
+  "title": "Turkey Tail",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Turkey-Tail-60-caps_2eda16cf-6370-41f2-a821-0528bd40b3fd.png?v=1750217180",
+  "sizes": "60 caps · 120 caps · 30 caps",
+  "fromPrice": "19.95"
+ },
+ "vegan-msm": {
+  "title": "Vegan MSM",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/MSM-300g_c296cb56-a4da-40ce-8d64-2343bafe6a8d.png?v=1748912973",
+  "sizes": "150 caps · 300 caps · 300g",
+  "fromPrice": "17.95"
+ },
+ "zensations-clear-mind": {
+  "title": "Zensations - Clear Mind",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Zensations-Clear-Mind-150g.png?v=1769974620",
+  "sizes": "150g · 1kg",
+  "fromPrice": "37.95"
+ },
+ "zensations-evening-calm": {
+  "title": "Zensations - Evening Calm",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Zensations-Evening-Calm-150g.png?v=1769974652",
+  "sizes": "150g · 1kg",
+  "fromPrice": "37.95"
+ },
+ "zensations-mindful-balance": {
+  "title": "Zensations - Mindful Balance",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Zensations-Mindful-Balance-150g.png?v=1769974686",
+  "sizes": "150g · 1kg",
+  "fromPrice": "37.95"
+ },
+ "zensations-universal-harmony": {
+  "title": "Zensations - Universal Harmony",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Zensations-Universal-Harmony-150g.png?v=1769974579",
+  "sizes": "150g · 1kg",
+  "fromPrice": "37.95"
+ },
+ "zensations-vibrant-rising": {
+  "title": "Zensations - Vibrant Rising",
+  "image": "https://cdn.shopify.com/s/files/1/0807/0918/9931/files/Zensations-Vibrant-Rising.jpg?v=1707756617",
+  "sizes": "150g · 1kg",
+  "fromPrice": "35.95"
+ }
+}
